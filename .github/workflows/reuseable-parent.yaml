@@ -1,0 +1,9 @@
+# This job orchestrates the different steps of the pipeline - allowing for a more modular approach to the pipeline.
+on:
+  workflow_call:
+
+jobs:
+  call-child:
+    uses: ./.github/workflows/reuseable-child.yaml
+    secrets: inherit
+  
